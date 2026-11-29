@@ -179,6 +179,6 @@ to see if it's a fit.
 
 # Recent Activity ⚡
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#12](https://github.com/guillemf/engineeringprotocolstack/pull/12) in [guillemf/engineeringprotocolstack](https://github.com/guillemf/engineeringprotocolstack)
+1. 🎉 Merged PR [#14](https://github.com/guillemf/engineeringprotocolstack/pull/14) in [guillemf/engineeringprotocolstack](https://github.com/guillemf/engineeringprotocolstack)
 <!--END_SECTION:activity-->
 
