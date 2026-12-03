@@ -179,6 +179,6 @@ to see if it's a fit.
 
 # Recent Activity ⚡
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Threadline v1.4.0](https://github.com/guillemf/threadline-releases/releases/tag/v1.4.0) in [guillemf/threadline-releases](https://github.com/guillemf/threadline-releases)
+1. ℹ️ Labeled issue [#21](https://github.com/guillemf/engineeringprotocolstack/issues/21) in [guillemf/engineeringprotocolstack](https://github.com/guillemf/engineeringprotocolstack)
 <!--END_SECTION:activity-->
 
