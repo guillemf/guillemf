@@ -179,6 +179,6 @@ to see if it's a fit.
 
 # Recent Activity ⚡
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#21](https://github.com/guillemf/engineeringprotocolstack/issues/21) in [guillemf/engineeringprotocolstack](https://github.com/guillemf/engineeringprotocolstack)
+1. ❗ Opened issue [#23](https://github.com/guillemf/engineeringprotocolstack/issues/23) in [guillemf/engineeringprotocolstack](https://github.com/guillemf/engineeringprotocolstack)
 <!--END_SECTION:activity-->
 
