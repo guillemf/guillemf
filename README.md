@@ -179,6 +179,6 @@ to see if it's a fit.
 
 # Recent Activity ⚡
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#25](https://github.com/guillemf/engineeringprotocolstack/issues/25) in [guillemf/engineeringprotocolstack](https://github.com/guillemf/engineeringprotocolstack)
+1. 🚀 Published release [Trunkline v0.1.0](https://github.com/guillemf/trunkline-releases/releases/tag/v0.1.0) in [guillemf/trunkline-releases](https://github.com/guillemf/trunkline-releases)
 <!--END_SECTION:activity-->
 
