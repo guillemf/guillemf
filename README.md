@@ -179,6 +179,6 @@ to see if it's a fit.
 
 # Recent Activity ⚡
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Trunkline v0.2.0](https://github.com/guillemf/trunkline-releases/releases/tag/v0.2.0) in [guillemf/trunkline-releases](https://github.com/guillemf/trunkline-releases)
+1. 🎉 Merged PR [#3](https://github.com/guillemf/threadline-bridge/pull/3) in [guillemf/threadline-bridge](https://github.com/guillemf/threadline-bridge)
 <!--END_SECTION:activity-->
 
